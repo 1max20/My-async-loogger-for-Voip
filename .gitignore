@@ -1,0 +1,31 @@
+Logger/
+out/
+.vs/
+CMakeSettings.json
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+CMakeCache.txt
+CMakeFiles/
+
+# Ручная сборка CMake
+build/
+cmake-build-*/
+
+# Временные файлы и логи
+*.log
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+
+# IDE и редакторы
+.idea/
+*.swp
+*.swo
+*~
